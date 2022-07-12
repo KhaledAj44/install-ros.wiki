@@ -1,13 +1,19 @@
-Task 1: Steps 
-Step 1 — Set up ROS Noetic repo for Ubuntu
+**Task 1: Steps **
 
-Step 2 - Add official ROS keyring
-sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
+**Step 1 — Set up ROS Noetic repo for Ubuntu**
 
-Step 3 — Update ROS package index
+**Step 2 - Add official ROS keyring**
+
+sudo apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key 
+C1CF6E31E6BADE8868B172B4F42ED6FBAB17C654
+
+
+**Step 3 — Update ROS package index**
 sudo apt-get update
 
-Step 4 — Install ROS Noetic package
+
+**Step 4 — Install ROS Noetic package**
+
 sudo apt-get install ros-noetic-desktop-full
 •	ros-noetic-desktop-full
 •	ros-noetic-desktop
@@ -15,10 +21,11 @@ sudo apt-get install ros-noetic-desktop-full
 •	ros-noetic-ros-cor
 Install ros-noetic-desktop-full 
 Includes (ros-noetic-desktop) (ros-noetic-perception) (ros-noetic-simulators) packages. 
-ros -noetic-desktop-full :
--desktop-full
+
+ros -noetic-desktop-full 
 sudo apt install ros-noetic-desktop-full
   
+
 Install ros-noetic-desktop
 Includes the following packages:
 •	robot
@@ -31,13 +38,17 @@ Includes the following packages:
 •	roslint
 •	urdf_tutorial
 •	visualization_tutorials
-to install it :
+
+**to install it :**
+
 sudo apt install ros-noetic-desktop
 
-Install ros-noetic-base:
+**Install ros-noetic-base:**
+
 sudo apt install ros-noetic-base
 
 Install ros-noetic-core
+
 Full list:
 •	catkin
 •	class_loader
@@ -66,6 +77,7 @@ Full list:
 
 
 **install ros-noetic-core:**
+
 sudo apt install ros-noetic-core
 sudo apt install python-rosdep python-rosinstall python-rosinstall-generator python-wstool build-essential
 sudo apt install python-rosdep
